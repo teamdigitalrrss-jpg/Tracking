@@ -170,13 +170,71 @@ th {
     box-shadow: 0 0 4px rgba(238, 35, 35, 0.6);
 }
 
+
+/* CLARO EL SALVADOR | Identidad visual compartida con los demás proyectos.
+   Solo presentación: se preservan los eventos y datos del sitio. */
+:root { --bg:#F0F1F3; --text:#192332; --card:#fff; --header:#252A31;
+ --form-bg:#fff; --form-text:#192332; --form-input-bg:#fff;
+ --form-input-text:#192332; --form-input-border:#DCE1E6; --form-input-focus:#E32636; }
+body.dark { --bg:#1e1e2f; --text:#f0f0f0; --card:#2a2a3d; --header:#171721;
+ --form-bg:#2a2a3d; --form-text:#f0f0f0; --form-input-bg:#343449;
+ --form-input-text:#fff; --form-input-border:#66667C; --form-input-focus:#E32636; }
+body { font-family:'Segoe UI',Arial,sans-serif; background:var(--bg); color:var(--text); }
+header { background:var(--card); padding:0 24px 17px; border-bottom:3px solid #E32636;
+ box-shadow:0 2px 12px rgba(18,27,40,.04); }
+.claro-brand { display:flex; align-items:center; gap:18px; min-height:80px; }
+.claro-logo { display:block; height:48px; max-width:160px; width:auto; object-fit:contain; flex-shrink:0; }
+.claro-divider { height:39px; width:1px; background:#DDE1E5; flex-shrink:0; }
+.claro-heading .titulo { text-align:left; color:var(--text); font-size:21px;
+ font-weight:750; letter-spacing:-.35px; margin:0 0 4px; }
+.claro-heading p { font-size:11px; font-weight:600; letter-spacing:.55px; color:#697586; margin:0; }
+body.dark .claro-heading p { color:#B8C0CE; }
+.actions { flex-wrap:wrap; gap:9px; margin-top:8px; }
+.actions button { background:#fff; color:#BE1E2D; border:1px solid #E9B4B9;
+ box-shadow:0 2px 5px rgba(22,34,48,.045); border-radius:8px; padding:10px 16px; }
+.actions button:hover { background:#FFF1F2; color:#BE1E2D; border-color:#E32636;
+ box-shadow:0 4px 12px rgba(22,34,48,.08); }
+.actions button:active { background:#FFE4E7; }
+.container { max-width:1600px; margin:auto; gap:18px; padding:24px; align-items:flex-start; }
+.table-container { width:78%; min-width:0; overflow-x:auto; border:1px solid #E1E4E8;
+ border-radius:12px; background:var(--card); box-shadow:0 4px 16px rgba(22,34,48,.075); }
+.form-container { width:22%; min-width:250px; }
+.form-container form { background:var(--form-bg); color:var(--form-text);
+ border:1px solid #E1E4E8; border-radius:12px; padding:20px;
+ box-shadow:0 4px 16px rgba(22,34,48,.075); }
+.form-container form:hover { box-shadow:0 6px 18px rgba(22,34,48,.09); }
+form label { color:var(--text); font-size:13px; font-weight:600; margin-top:14px; }
+.form-container input,.form-container select,.form-container textarea {
+ background:var(--form-input-bg); color:var(--form-input-text); border:1px solid var(--form-input-border);
+ padding:10px 11px; border-radius:7px; font-size:13px; }
+.form-container input:focus,.form-container select:focus,.form-container textarea:focus {
+ border-color:#E32636; box-shadow:0 0 0 3px rgba(227,38,54,.12); }
+.form-container button[type="submit"] { background:#E32636; color:#fff; border:1px solid #E32636;
+ padding:11px 16px; margin-top:17px; box-shadow:0 3px 9px rgba(227,38,54,.19); width:100%; }
+.form-container button[type="submit"]:hover { background:#BE1E2D; }
+table { background:var(--card); border-radius:0; min-width:800px; }
+th { background:#252A31; color:#fff; border:1px solid #414852; border-bottom:2px solid #E32636;
+ padding:12px 10px; font-size:13px; }
+td { border:1px solid #E7E9ED; padding:10px; font-size:13px; color:var(--text); }
+tbody tr:nth-child(even) { background:rgba(150,160,175,.045); }
+tbody tr:hover { background:#FFF1F2; }
+body.dark tbody tr:hover { background:#393447; }
+td[contenteditable="true"]:focus { outline:2px solid #E32636; outline-offset:-2px; background:var(--card); }
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {
+ outline:3px solid rgba(227,38,54,.28); outline-offset:2px; }
+@media(max-width:900px) { .container { flex-direction:column; padding:15px; }
+ .table-container,.form-container { width:100%; min-width:0; } }
+@media(max-width:550px) { header { padding:0 14px 15px; }
+ .claro-brand { gap:10px; } .claro-logo { height:38px; max-width:110px; }
+ .claro-divider { height:34px; } .claro-heading .titulo { font-size:16px; }
+ .claro-heading p { font-size:9px; } .actions button { flex:1 1 auto; } }
 </style>
 </head>
 
 <body>
 
 <header>
-    <h1 class="titulo">Tracking RRSS</h1>
+    <div class="claro-brand"><img class="claro-logo" src="https://raw.githubusercontent.com/teamdigitalrrss-jpg/tNPS-diario/main/claro%20(1).png" alt="Claro" height="48"><span class="claro-divider" aria-hidden="true"></span><div class="claro-heading"><h1 class="titulo">Tracking RRSS</h1><p>SEGUIMIENTO Y AUDITORÍA DE CONTACTOS</p></div></div>
         <div class="actions">
         <button onclick="exportarExcel()">📁 Exportar Excel</button>
         <button onclick="copiarTablaImagen()">📸 Copiar tabla como imagen</button>
